@@ -1,46 +1,46 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T12:45:06Z",
+  "updated": "2026-11-29T14:29:43Z",
   "apps": {
     "com.theagronews.reader": {
       "name": "The Agro News (Bengali)",
       "android": {
-        "versionCode": 6,
-        "versionName": "1.0.5",
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.0.5/the-agro-news-1.0.5.apk",
-        "sha256": "3f0fd28de1efef5c870681ad30ca65c0dd0ea5c57c6a7c70724bdbe75bc971e9",
-        "size": 32800868,
-        "notes": "The Bengali edition (theagronews.com) as its own app; updates checked every 12 hours, plus a manual check in Profile.",
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.0.5"
+        "versionCode": 7,
+        "versionName": "1.0.6",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.0.6/the-agro-news-1.0.6.apk",
+        "sha256": "7ead927d0ce45981d8e0fb700e7530e57d3f418be24acd379e4e242e6131f334",
+        "size": 32801320,
+        "notes": "Built with the app's own AdMob App ID; updates checked every 12 hours, plus a manual check in Profile.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.0.6"
       },
       "ios": {
-        "version": "1.0.5",
-        "build": 6,
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.0.5/the-agro-news-1.0.5-unsigned.ipa",
-        "sha256": "cf55eab85868d1c364efb877a2cd6d6d45703af5f46ef6ea664f00f8a07e57e4",
-        "size": 6144828,
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.0.5",
+        "version": "1.0.6",
+        "build": 7,
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.0.6/the-agro-news-1.0.6-unsigned.ipa",
+        "sha256": "95d3fa6192c711d16f8e45cf2fb013991d597b0bdbe875425fcd0584837b1c1b",
+        "size": 6144844,
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.0.6",
         "signed": false
       }
     },
     "com.agronewstoday.reader": {
       "name": "Agro News Today (English)",
       "android": {
-        "versionCode": 6,
-        "versionName": "1.0.5",
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.0.5/agro-news-today-1.0.5.apk",
-        "sha256": "95da09044db2548e8eaa71eafcdccca9662c30866ac1e283fa6523b045eac243",
-        "size": 32800860,
-        "notes": "First release of the English edition (agronewstoday.com); updates checked every 12 hours, plus a manual check in Profile.",
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.0.5"
+        "versionCode": 7,
+        "versionName": "1.0.6",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.0.6/agro-news-today-1.0.6.apk",
+        "sha256": "ab8b706660f5f1052deecd2447428b64579b7256fa7de871161b38339f824f0c",
+        "size": 32801320,
+        "notes": "AdMob ads with the app's own App ID and banner unit; updates checked every 12 hours, plus a manual check in Profile.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.0.6"
       },
       "ios": {
-        "version": "1.0.5",
-        "build": 6,
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.0.5/agro-news-today-1.0.5-unsigned.ipa",
-        "sha256": "6f804089db2828b06e0840a4c723e11068f6a9992931fefe97cf9e45cbd4c308",
-        "size": 6144876,
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.0.5",
+        "version": "1.0.6",
+        "build": 7,
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.0.6/agro-news-today-1.0.6-unsigned.ipa",
+        "sha256": "1ac12f6ca611d64650ef60b967746ef27539623a19d3d9e024ed3bc5f8902b72",
+        "size": 6144846,
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.0.6",
         "signed": false
       }
     },
