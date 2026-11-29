@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "updated": "2026-11-29T07:56:04Z",
+  "apps": {
+    "com.theagronews.reader": {
+      "name": "The Agro News",
+      "android": {
+        "versionCode": 5,
+        "versionName": "1.0.4",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/reader-v1.0.4/the-agro-news-1.0.4.apk",
+        "sha256": "30abac9001903ce46dcbd2afd13370b372e93e22677fc5e05ca82035d39ed9e4",
+        "size": 32800460,
+        "notes": "Automatic updates from this repository every 6 hours, plus a manual check in Profile.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/reader-v1.0.4"
+      },
+      "ios": {
+        "version": "1.0.4",
+        "build": 5,
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/reader-v1.0.4/the-agro-news-1.0.4-unsigned.ipa",
+        "sha256": "a9b387d32ae79573f77a78712c7aaf9bd2e15099b519279ce8a5ee1b9b9ae44e",
+        "size": 6145271,
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/reader-v1.0.4",
+        "signed": false
+      }
+    },
+    "com.theagronews.newsroom": {
+      "name": "The Agro News Newsroom",
+      "android": {
+        "versionCode": 3,
+        "versionName": "1.0.2",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/newsroom-v1.0.2/the-agro-news-newsroom-1.0.2.apk",
+        "sha256": "e8a61c8b00c3c85e117a2299576d790f5a656128983db8b8d2fef184826df058",
+        "size": 28627874,
+        "notes": "Automatic updates from this repository every 6 hours, plus a manual check in Profile and on the sign-in screen.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/newsroom-v1.0.2"
+      },
+      "ios": {
+        "version": "1.0.2",
+        "build": 3,
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/newsroom-v1.0.2/the-agro-news-newsroom-1.0.2-unsigned.ipa",
+        "sha256": "5d557fd3ca8c085be1d2e9cdae52db180a3263a9c52e0ac4810d761ebe704fca",
+        "size": 4886894,
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/newsroom-v1.0.2",
+        "signed": false
+      }
+    }
+  }
+}
