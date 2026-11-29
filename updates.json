@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T07:56:04Z",
+  "updated": "2026-11-29T08:07:01Z",
   "apps": {
     "com.theagronews.reader": {
       "name": "The Agro News",
@@ -29,8 +29,8 @@
         "versionCode": 3,
         "versionName": "1.0.2",
         "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/newsroom-v1.0.2/the-agro-news-newsroom-1.0.2.apk",
-        "sha256": "e8a61c8b00c3c85e117a2299576d790f5a656128983db8b8d2fef184826df058",
-        "size": 28627874,
+        "sha256": "04a589ff5686e32df3776429d4b7cde57545bb51c0b0f0c55840243bb36d9f26",
+        "size": 28627906,
         "notes": "Automatic updates from this repository every 6 hours, plus a manual check in Profile and on the sign-in screen.",
         "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/newsroom-v1.0.2"
       },
