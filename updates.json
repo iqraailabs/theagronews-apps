@@ -1,30 +1,30 @@
 {
   "schema": 1,
-  "updated": "2026-11-29T14:29:43Z",
+  "updated": "2026-11-30T16:18:46Z",
   "apps": {
     "com.theagronews.reader": {
-      "name": "The Agro News (Bengali)",
+      "name": "The Agro News",
       "android": {
-        "versionCode": 7,
-        "versionName": "1.0.6",
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.0.6/the-agro-news-1.0.6.apk",
-        "sha256": "7ead927d0ce45981d8e0fb700e7530e57d3f418be24acd379e4e242e6131f334",
-        "size": 32801320,
-        "notes": "Built with the app's own AdMob App ID; updates checked every 12 hours, plus a manual check in Profile.",
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.0.6"
+        "versionCode": 8,
+        "versionName": "1.0.7",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.0.7/the-agro-news-1.0.7.apk",
+        "sha256": "660028e5306cbdd0e90cb82dc646ba4cc7df12fdf0bd739039155d71310267e9",
+        "size": 32801280,
+        "notes": "The app is now called The Agro News on the home screen; updates checked every 12 hours, plus a manual check in Profile.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.0.7"
       },
       "ios": {
-        "version": "1.0.6",
-        "build": 7,
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.0.6/the-agro-news-1.0.6-unsigned.ipa",
-        "sha256": "95d3fa6192c711d16f8e45cf2fb013991d597b0bdbe875425fcd0584837b1c1b",
-        "size": 6144844,
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.0.6",
+        "version": "1.0.7",
+        "build": 8,
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.0.7/the-agro-news-1.0.7-unsigned.ipa",
+        "sha256": "55e94f34cd3f3201357f9bc04a9909ba111955bea2ab4b475d02834d20f010dd",
+        "size": 6144798,
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.0.7",
         "signed": false
       }
     },
     "com.agronewstoday.reader": {
-      "name": "Agro News Today (English)",
+      "name": "Agro News Today",
       "android": {
         "versionCode": 7,
         "versionName": "1.0.6",

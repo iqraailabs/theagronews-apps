@@ -8,7 +8,7 @@ newspaper you read (or both).
 
 | App | Who it is for | Android | iPhone |
 |---|---|---|---|
-| **দ্য এগ্রো নিউজ** (Bengali) | readers of [theagronews.com](https://theagronews.com) | [Latest Bengali release](https://github.com/iqraailabs/theagronews-apps/releases?q=bangla&expanded=true) | same release, `.ipa` file |
+| **The Agro News** (Bengali) | readers of [theagronews.com](https://theagronews.com) | [Latest Bengali release](https://github.com/iqraailabs/theagronews-apps/releases?q=bangla&expanded=true) | same release, `.ipa` file |
 | **Agro News Today** (English) | readers of [agronewstoday.com](https://agronewstoday.com) | [Latest English release](https://github.com/iqraailabs/theagronews-apps/releases?q=english&expanded=true) | same release, `.ipa` file |
 | **The Agro News Newsroom** (নিউজরুম) | newsroom staff only, needs an ERP login | [Latest newsroom release](https://github.com/iqraailabs/theagronews-apps/releases?q=newsroom&expanded=true) | same release, `.ipa` file |
 
