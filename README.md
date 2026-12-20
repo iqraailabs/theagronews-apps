@@ -23,7 +23,7 @@ newspaper you read (or both).
 
 All three apps update themselves from this repository:
 
-* **Screens (reader apps, from 1.1.1):** new screens are fetched in the background, checked against
+* **Screens (reader apps, from 1.1.2):** new screens are fetched in the background, checked against
   a signature, and appear the next time the app is opened. Nothing to tap, on any Android version.
 * **Whole app:** every 6 hours the app checks
   [`updates.json`](updates.json) for a newer build, also when it is closed. On Android 12 and newer, with the app closed and the permission below given once, the update installs on
