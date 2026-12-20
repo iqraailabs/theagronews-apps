@@ -14,7 +14,8 @@ newspaper you read (or both).
 
 ## Installing on Android
 
-1. Open the release and download the `.apk` file.
+1. Download the `.apk` file from [theagronews.com/apps](https://theagronews.com/apps) or
+   [agronewstoday.com/apps](https://agronewstoday.com/apps), or from the release here.
 2. Open the downloaded file. If Android asks, allow your browser to install apps.
 3. Tap **Install**.
 
@@ -22,8 +23,10 @@ newspaper you read (or both).
 
 All three apps update themselves from this repository:
 
-* **Every 12 hours** (reader apps; every 6 hours for the newsroom app) the app checks
-  [`updates.json`](updates.json) for a newer build, also when it is closed. On Android 12 and newer, with the app closed, the update installs on
+* **Screens (reader apps, from 1.1.0):** new screens are fetched in the background, checked against
+  a signature, and appear the next time the app is opened. Nothing to tap, on any Android version.
+* **Whole app:** every 6 hours the app checks
+  [`updates.json`](updates.json) for a newer build, also when it is closed. On Android 12 and newer, with the app closed and the permission below given once, the update installs on
   its own. Otherwise it downloads in the background and the app offers **Install** the
   next time you open it.
 * **Manual check:** reader apps → Profile tab → *App updates* / *অ্যাপ আপডেট* →
