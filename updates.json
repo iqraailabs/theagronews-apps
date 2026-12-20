@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T12:48:33.682Z",
+  "updated": "2026-12-20T12:48:47Z",
   "apps": {
     "com.theagronews.reader": {
       "name": "The Agro News",
       "android": {
-        "versionCode": 10,
-        "versionName": "1.1.0",
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.1.0/the-agro-news-1.1.0.apk",
-        "sha256": "cf1b5944b546466d47c2aaf04592385bc5353b482a2f1c9191093326bd8471eb",
-        "size": 35723442,
-        "notes": "The website's new design on every screen size. From this version on, the app keeps its screens up to date by itself.",
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.1.0"
+        "versionCode": 11,
+        "versionName": "1.1.1",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.1.1/the-agro-news-1.1.1.apk",
+        "sha256": "3f1c8dab187604febd8747abe9e01961418a314933ea26e405f224d5efe5d77d",
+        "size": 36505994,
+        "notes": "Opens with news even on a weak connection, no missing words, and the Back button works on Android 16.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.1.1"
       },
       "ios": {
         "version": "1.0.7",
@@ -34,13 +34,13 @@
     "com.agronewstoday.reader": {
       "name": "Agro News Today",
       "android": {
-        "versionCode": 10,
-        "versionName": "1.1.0",
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.1.0/agro-news-today-1.1.0.apk",
-        "sha256": "5e6293f8db0b1af2488b181029625d02df043fd65d3e62113473d2738ff8c65b",
-        "size": 35723466,
-        "notes": "The website's new design on every screen size. From this version on, the app keeps its screens up to date by itself.",
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.1.0"
+        "versionCode": 11,
+        "versionName": "1.1.1",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.1.1/agro-news-today-1.1.1.apk",
+        "sha256": "e3c6045a423b9689aabb070498fe052cfb6b9c3442f9ec4e099f95332cc47867",
+        "size": 36549954,
+        "notes": "Opens with news even on a weak connection, no missing words, and the Back button works on Android 16.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.1.1"
       },
       "ios": {
         "version": "1.0.6",
