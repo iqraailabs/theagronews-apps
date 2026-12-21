@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T06:39:17.378Z",
+  "updated": "2026-12-21T09:00:54.407Z",
   "apps": {
     "com.theagronews.reader": {
       "name": "The Agro News",
@@ -24,11 +24,11 @@
       },
       "js": {
         "runtime": 1,
-        "build": 8,
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/screens-1.8/screens-1.8.zip",
-        "sha256": "cab11d2554fea37e7f407d2846e50c98100e589a20fbb56e1844ab904b7100c8",
-        "size": 1958249,
-        "signature": "HannK2MgTX/4/XtCwjQNb4N7C6IPgFRQlmbEuvqnOfJd2fBTMZYyaILnO5sGrEnmfh0p9LQR29GGV/H7MRgFGxAKFf0Qk2UrONLBnSigpnTRCjE5hn8+5kwfQ/WEytM+8P6yB9VZZ7g1HXK/wr/02mWy4SZGxKYWlXOpdNrq09O1emYrdImpce2BOiEz2EI/hoROGcSs5Ogu/svpNu1G8tSBydNPgXvcKzld/c3oxOwyvuK2ftYOWsSrToBl6lQk/jLC1oOWGcEwGgX+9fhjmAWNu/c05jTQujwkM1I9W+G41MoNVKtzdzhiaOZzUnv7PJDe4Sp0uva7dJWppsxZWw=="
+        "build": 9,
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/screens-1.9/screens-1.9.zip",
+        "sha256": "72957c70f6912bdf72ba99df2ffdfd96218e2bb16be650761a99796ae997dbbd",
+        "size": 1959821,
+        "signature": "csBxcikLyMAEHvNpCo+qFhzGhPgY5nowOFwxkg1nvHTj4s6mxttbQSs0jlqtkuAj0CZhvcIZ85aX0G2lGANHNu8JcyhH2UgsJ5+hRDWH9KTT1dtAePtWUKwV0JI60Zimc66r3tGS0CR1KhZGFfBSuHsxorjx0Ly6PLeDNef97NreQ0duT4rt/989OSfOz8xQvK88fcFzalW7jIVOigUSnFOsapgSZW2YI1Ess6hYIhUMD+TslfaXA5rnC6nqd3/jvXB2ke+6RvW8LF8XfWJljRIOFOqqxkcjSr0sjTKGZIcnd92b8nGNUD0v8S7Q/FJaFiFfDfiwwZZORlK84lzByw=="
       }
     },
     "com.agronewstoday.reader": {
@@ -53,11 +53,11 @@
       },
       "js": {
         "runtime": 1,
-        "build": 8,
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/screens-1.8/screens-1.8.zip",
-        "sha256": "cab11d2554fea37e7f407d2846e50c98100e589a20fbb56e1844ab904b7100c8",
-        "size": 1958249,
-        "signature": "GmvTEFvtdjkISDQU8ffcgQciJ5rGMh7vdVvwvXDIdIiay1d3jkXAOwD0sdBxQbHB09JODSUrsHdyxEdpR8KvHNcf6mu5oNWOFQiefcntoxxADHcR3AUcmAvjBWRnsBvCZ/bvWCRN7Prvc9nr9IYw6ow2KlPFdKvWy1/s/FP1xR2FnlmhBiY0uGGoNOouKam9wCa5QJqjv1ffEP6bONhDpkhGTiUweLVoWF1lh6OCQhXoAepwI/nTbLZ/dkGAZ4UOwJ7BqJ1JrVz5Oh7rAHcRgkggVrOhQ7agAX8n7WTvJDCbIsVLLlQ3JprbJYjts8fIlRnW1o5I+IPBOxnDgRHitg=="
+        "build": 9,
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/screens-1.9/screens-1.9.zip",
+        "sha256": "72957c70f6912bdf72ba99df2ffdfd96218e2bb16be650761a99796ae997dbbd",
+        "size": 1959821,
+        "signature": "zTLBIKBzf3v2QhradQNmKlfkTBv17OXi2jmjzlJba5oi6Jgdv1QufnlYb7RpDYGtSm0geybJroelcPJeRPKIY4zZLFvQ6P9D/8opDQ3nDLYhKwZY6+VkXuy/9+xcmKBm68Yqg9DvhSDlyE/huDx06Zwhgulc/dY1S4MYMg56wzc4jWChMwD9oQ9QVyq8FguSRUcr7jx6uudvHcPUZVJ3A2odTaXJse1tIDTCkDVvnCznXzgpjE8OTbKiqIYbiMTMSCBncFi90nj4017DEB000xgWVlZY6k/N8vjIJqL4PMhJU+MTe4wxJpSm0vXYAcB7zA6aKOQZHqkWihOYJI1FwQ=="
       }
     },
     "com.theagronews.newsroom": {
