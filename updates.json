@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T17:58:31.000Z",
+  "updated": "2026-12-21T02:55:12.000Z",
   "apps": {
     "com.theagronews.reader": {
       "name": "The Agro News",
       "android": {
-        "versionCode": 13,
-        "versionName": "1.1.3",
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.1.3/the-agro-news-1.1.3.apk",
-        "sha256": "3a3efba45de6efd68cb87b2134054967e78cc723f413a09bbf196fa1bdbd0ce8",
-        "size": 20283670,
-        "notes": "Better search: whole sentences, word endings and spelling mistakes.",
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.1.3"
+        "versionCode": 14,
+        "versionName": "1.1.4",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.1.4/the-agro-news-1.1.4.apk",
+        "sha256": "34de80ba277fccaafe987e71d3d9db8d188a382c683bfe260b1522e589302b70",
+        "size": 20288010,
+        "notes": "Voice search: tap the microphone in the search box and speak.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.1.4"
       },
       "ios": {
         "version": "1.0.7",
@@ -34,13 +34,13 @@
     "com.agronewstoday.reader": {
       "name": "Agro News Today",
       "android": {
-        "versionCode": 13,
-        "versionName": "1.1.3",
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.1.3/agro-news-today-1.1.3.apk",
-        "sha256": "73119f31c84a92a97725936c0bf08a92d8461b61ee4b6fd449db04667b836209",
-        "size": 20283658,
-        "notes": "Better search: whole sentences, word endings and spelling mistakes.",
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.1.3"
+        "versionCode": 14,
+        "versionName": "1.1.4",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.1.4/agro-news-today-1.1.4.apk",
+        "sha256": "fd6ee152e2866392ae42ad32847cd9241d0d09f72974b1e408250669065ee8dc",
+        "size": 20288130,
+        "notes": "Voice search: tap the microphone in the search box and speak.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.1.4"
       },
       "ios": {
         "version": "1.0.6",
