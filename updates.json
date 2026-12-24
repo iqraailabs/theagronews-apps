@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T05:35:34.778Z",
+  "updated": "2026-12-24T08:01:55.571Z",
   "apps": {
     "com.theagronews.reader": {
       "name": "The Agro News",
@@ -14,12 +14,12 @@
         "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.2.0"
       },
       "ios": {
-        "version": "1.0.7",
-        "build": 8,
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.0.7/the-agro-news-1.0.7-unsigned.ipa",
-        "sha256": "55e94f34cd3f3201357f9bc04a9909ba111955bea2ab4b475d02834d20f010dd",
-        "size": 6144798,
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.0.7",
+        "version": "1.2.0",
+        "build": 15,
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.2.0/the-agro-news-1.2.0-unsigned.ipa",
+        "sha256": "1da64a61cd28b7efe0f5c64992fc4a21f745f568fe20f343835c8e551f65ea21",
+        "size": 8108535,
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.2.0",
         "signed": false
       },
       "js": {
@@ -43,12 +43,12 @@
         "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.2.0"
       },
       "ios": {
-        "version": "1.0.6",
-        "build": 7,
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.0.6/agro-news-today-1.0.6-unsigned.ipa",
-        "sha256": "1ac12f6ca611d64650ef60b967746ef27539623a19d3d9e024ed3bc5f8902b72",
-        "size": 6144846,
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.0.6",
+        "version": "1.2.0",
+        "build": 15,
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.2.0/agro-news-today-1.2.0-unsigned.ipa",
+        "sha256": "70b64188667931470fb53ffb0944d176e080115f869ab6d836b26c0723e7eff1",
+        "size": 8108532,
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.2.0",
         "signed": false
       },
       "js": {
