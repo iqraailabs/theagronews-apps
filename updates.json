@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T09:00:54.407Z",
+  "updated": "2026-12-24T05:32:29.299Z",
   "apps": {
     "com.theagronews.reader": {
       "name": "The Agro News",
       "android": {
-        "versionCode": 14,
-        "versionName": "1.1.4",
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.1.4/the-agro-news-1.1.4.apk",
-        "sha256": "34de80ba277fccaafe987e71d3d9db8d188a382c683bfe260b1522e589302b70",
-        "size": 20288010,
-        "notes": "Voice search: tap the microphone in the search box and speak.",
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.1.4"
+        "versionCode": 15,
+        "versionName": "1.2.0",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/bangla-v1.2.0/the-agro-news-1.2.0.apk",
+        "sha256": "eaf150f119d2ef574948a3dcb64694f8ce195dd13b399d0d55dd1e880d737e9c",
+        "size": 20273534,
+        "notes": "Stories read aloud: press Listen on a story, or say \"খবর পড়ো\" to the microphone in the search box.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/bangla-v1.2.0"
       },
       "ios": {
         "version": "1.0.7",
@@ -34,13 +34,13 @@
     "com.agronewstoday.reader": {
       "name": "Agro News Today",
       "android": {
-        "versionCode": 14,
-        "versionName": "1.1.4",
-        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.1.4/agro-news-today-1.1.4.apk",
-        "sha256": "fd6ee152e2866392ae42ad32847cd9241d0d09f72974b1e408250669065ee8dc",
-        "size": 20288130,
-        "notes": "Voice search: tap the microphone in the search box and speak.",
-        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.1.4"
+        "versionCode": 15,
+        "versionName": "1.2.0",
+        "url": "https://github.com/iqraailabs/theagronews-apps/releases/download/english-v1.2.0/agro-news-today-1.2.0.apk",
+        "sha256": "0b0d5d7c2c933b7b41bb87af818b4341f6a0e5467f248cd5dc696f1d987550df",
+        "size": 20273582,
+        "notes": "Stories read aloud: press Listen on a story, or say \"read the news\" to the microphone in the search box.",
+        "release": "https://github.com/iqraailabs/theagronews-apps/releases/tag/english-v1.2.0"
       },
       "ios": {
         "version": "1.0.6",
